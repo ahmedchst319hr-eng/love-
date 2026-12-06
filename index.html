@@ -1,0 +1,886 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Maryam ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  background: #09060d;
+  color: #f8eaf2;
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+}
+
+/* CONTINUOUS LIVE WALLPAPER */
+#liveWallpaper {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 20% 20%, #35132f, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, #24113c, transparent 50%),
+    #09060d;
+}
+
+#particles {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.aurora {
+  position: absolute;
+  width: 65vw;
+  height: 65vw;
+  max-width: 700px;
+  max-height: 700px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: .23;
+  pointer-events: none;
+  animation: auroraMove 18s ease-in-out infinite alternate;
+}
+
+.aurora.one {
+  background: #a32c75;
+  top: -30%;
+  left: -20%;
+}
+
+.aurora.two {
+  background: #6435a5;
+  right: -25%;
+  bottom: -35%;
+  animation-delay: -8s;
+}
+
+.aurora.three {
+  background: #8a234f;
+  top: 40%;
+  left: 40%;
+  width: 35vw;
+  height: 35vw;
+  animation-duration: 24s;
+}
+
+@keyframes auroraMove {
+  from { transform: translate(-10%, -5%) scale(.85); }
+  to { transform: translate(20%, 15%) scale(1.2); }
+}
+
+/* SECTIONS */
+section {
+  min-height: 100vh;
+  padding: 85px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+  isolation: isolate;
+  background: rgba(9, 6, 13, .27);
+}
+
+.hero {
+  background: linear-gradient(145deg, rgba(20,8,22,.35), rgba(10,6,15,.25));
+}
+
+.dark-section {
+  background: rgba(13,8,19,.35);
+}
+
+.purple-section {
+  background: rgba(30,12,39,.32);
+}
+
+.burgundy-section {
+  background: rgba(40,9,24,.32);
+}
+
+.love-letter {
+  background:
+    radial-gradient(ellipse at top, rgba(110,30,75,.23), transparent 65%),
+    rgba(10,6,14,.35);
+}
+
+h1 {
+  font-size: clamp(40px, 8vw, 76px);
+  color: #f5b6d4;
+  text-shadow: 0 0 25px #a83c76;
+  margin: 25px 0;
+  animation: titleGlow 3s ease-in-out infinite alternate;
+}
+
+h2 {
+  font-size: clamp(28px, 5vw, 42px);
+  color: #f2b5d0;
+  margin-bottom: 25px;
+}
+
+h3 {
+  color: #e99abe;
+  margin: 24px 0;
+  line-height: 1.7;
+}
+
+p {
+  max-width: 750px;
+  font-size: 18px;
+  line-height: 2;
+  margin: 12px auto;
+  color: #e8dce5;
+}
+
+.small-title {
+  color: #d18bad;
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+@keyframes titleGlow {
+  from { text-shadow: 0 0 15px #a83c76; }
+  to { text-shadow: 0 0 38px #e66caf, 0 0 65px #7a328f; }
+}
+
+/* CARDS */
+.card {
+  width: 100%;
+  max-width: 850px;
+  padding: 40px 25px;
+  border: 1px solid rgba(218,140,180,.35);
+  border-radius: 25px;
+  background: rgba(255,255,255,.055);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(0,0,0,.4);
+}
+
+/* HEARTS */
+.heart {
+  font-size: 60px;
+  animation: heartbeat 1.5s infinite;
+  filter: drop-shadow(0 0 12px #c94f8d);
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.13); }
+}
+
+/* BUTTONS */
+button, .surprise-link {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid #c46b99;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #35182d, #703052);
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 12px;
+  text-decoration: none;
+  transition: .35s;
+  box-shadow: 0 0 15px rgba(196,80,140,.15);
+}
+
+button:hover, .surprise-link:hover {
+  background: linear-gradient(135deg, #713454, #a34b7b);
+  box-shadow: 0 0 28px #a83c76;
+  transform: translateY(-4px) scale(1.03);
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  max-width: 850px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 1px solid #995575;
+  background: #1b111d;
+  box-shadow: 0 8px 25px rgba(0,0,0,.35);
+  transition: transform .5s, box-shadow .5s;
+}
+
+.gallery img:hover {
+  transform: scale(1.045) rotate(1deg);
+  box-shadow: 0 0 28px #a83c76;
+}
+
+.signature {
+  color: #f0b4d0;
+  font-style: italic;
+  margin-top: 30px;
+}
+
+/* REASONS */
+.reasons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  max-width: 750px;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.reason {
+  padding: 22px 15px;
+  border-radius: 18px;
+  border: 1px solid rgba(218,140,180,.3);
+  background: rgba(255,255,255,.055);
+  color: #f4c4db;
+  transition: .4s;
+}
+
+.reason:hover {
+  transform: translateY(-7px);
+  background: rgba(140,50,100,.22);
+  box-shadow: 0 0 22px rgba(220,100,160,.2);
+}
+
+/* SECRET MESSAGE */
+.secret-section {
+  background: rgba(35,10,31,.32);
+}
+
+#secretText {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateY(25px);
+  transition: max-height 1.6s ease, opacity 1s ease, transform 1s ease;
+}
+
+#secretText.show {
+  max-height: 700px;
+  opacity: 1;
+  transform: translateY(0);
+  margin-top: 25px;
+}
+
+/* GIFT */
+.gift {
+  font-size: 90px;
+  cursor: pointer;
+  display: inline-block;
+  animation: giftBounce 2s infinite;
+  filter: drop-shadow(0 0 15px #b84c85);
+  transition: .4s;
+}
+
+.gift:hover {
+  transform: scale(1.15);
+}
+
+@keyframes giftBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+#giftMessage {
+  display: none;
+  animation: fadeUp 1.2s ease both;
+}
+
+#giftMessage.show {
+  display: block;
+}
+
+/* SIGNATURE AND FOOTER */
+footer {
+  padding: 35px 15px;
+  text-align: center;
+  background: rgba(8,6,10,.85);
+  color: #d99ab9;
+}
+
+/* REVEAL ON SCROLL */
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* CONFETTI */
+#confetti-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.confetti {
+  position: absolute;
+  top: -20px;
+  left: var(--left);
+  width: 8px;
+  height: 13px;
+  background: var(--color);
+  animation: fall var(--duration) linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:600px) {
+  section { padding: 65px 16px; }
+  .card { padding: 28px 18px; }
+  p { font-size: 16px; }
+  .gallery img { height: 210px; }
+  .reasons { grid-template-columns: 1fr; }
+  .aurora { filter: blur(65px); }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LIVE WALLPAPER: RUNS BEHIND EVERY SECTION -->
+<div id="liveWallpaper">
+  <div class="aurora one"></div>
+  <div class="aurora two"></div>
+  <div class="aurora three"></div>
+  <canvas id="particles"></canvas>
+</div>
+
+<audio id="music" loop preload="none">
+  <source src="./music.mp3" type="audio/mpeg">
+</audio>
+
+<div id="confetti-container"></div>
+
+<!-- 1. BIRTHDAY OPENING -->
+<section class="hero" id="home">
+
+  <div class="heart">🎂❤️</div>
+
+  <p class="small-title">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+
+  <h1>Happy Birthday Maryam</h1>
+
+  <p>
+    Today is your day, and I hope it becomes
+    as beautiful as your smile.
+  </p>
+
+  <button type="button" id="musicBtn">🎵 Play Music</button>
+
+  <a class="surprise-link" href="#welcome">
+    Open Your Surprise ✨
+  </a>
+
+</section>
+
+<!-- 2. BIRTHDAY MESSAGE -->
+<section class="dark-section" id="welcome">
+
+  <div class="card reveal">
+
+    <div class="heart">🌹</div>
+
+    <h2>For You, Maryam</h2>
+
+    <p>
+      Aaj ka din mere liye bhi bohat special hai,
+      kyun ke aaj us insan ka birthday hai jo mere
+      dil ke bohat qareeb hai.
+    </p>
+
+    <p>
+      Meri dua hai ke tumhari zindagi hamesha
+      khushiyon, sukoon aur kamyabi se bhari rahe.
+    </p>
+
+    <a class="surprise-link" href="#memories">
+      Our Memories 📸
+    </a>
+
+  </div>
+
+</section>
+
+<!-- 3. PHOTO GALLERY -->
+<section class="purple-section" id="memories">
+
+  <p class="small-title reveal">SPECIAL MOMENTS</p>
+
+  <h2 class="reveal">Beautiful Memories 📸</h2>
+
+  <p class="reveal">Some memories are too special to forget.</p>
+
+  <div class="gallery reveal">
+
+    <img src="images/photo1.jpg" alt="Memory 1">
+    <img src="images/photo2.jpg" alt="Memory 2">
+    <img src="images/photo3.jpg" alt="Memory 3">
+    <img src="images/photo4.jpg" alt="Memory 4">
+
+  </div>
+
+  <a class="surprise-link" href="#wishes">
+    Next Surprise 💗
+  </a>
+
+</section>
+
+<!-- 4. BIRTHDAY WISH -->
+<section class="burgundy-section" id="wishes">
+
+  <div class="card reveal">
+
+    <div class="heart">💗</div>
+
+    <h2>My Birthday Wish</h2>
+
+    <p>
+      May Allah bless you with endless happiness,
+      good health, success and peace.
+    </p>
+
+    <p>
+      Tumhari har achi dua qabool ho aur tumhara
+      har aane wala din pehle se zyada khoobsurat ho.
+    </p>
+
+    <a class="surprise-link" href="#reasons">
+      Something Special 💝
+    </a>
+
+  </div>
+
+</section>
+
+<!-- 5. REASONS -->
+<section class="dark-section" id="reasons">
+
+  <p class="small-title reveal">10 LITTLE THINGS</p>
+
+  <h2 class="reveal">Why You Are Special ❤️</h2>
+
+  <div class="reasons reveal">
+
+    <div class="reason">🌸 Your beautiful smile</div>
+    <div class="reason">💗 Your kindness</div>
+    <div class="reason">✨ Your lovely nature</div>
+    <div class="reason">🌹 Your sweet words</div>
+    <div class="reason">🦋 Your uniqueness</div>
+    <div class="reason">💫 Your happiness</div>
+    <div class="reason">❤️ Your special place</div>
+    <div class="reason">🌙 Your presence</div>
+    <div class="reason">🎀 Your little moments</div>
+    <div class="reason">💖 Simply being you</div>
+
+  </div>
+
+  <a class="surprise-link" href="#letter">
+    One More Thing 💌
+  </a>
+
+</section>
+
+<!-- 6. LOVE LETTER -->
+<section class="love-letter" id="letter">
+
+  <div class="card reveal">
+
+    <div class="heart">❤️</div>
+
+    <p class="small-title">A MESSAGE FROM MY HEART</p>
+
+    <h2>What My Heart Wants to Tell You</h2>
+
+    <h3>Meri Pyari Maryam ❤️</h3>
+
+    <p>
+      Pata nahi main apne dil ki feelings lafzon mein
+      kaise bayan karun, lekin itna zaroor kehna chahta
+      hoon ke main tumse bohat bohat zyada pyaar karta hoon.
+      Tum meri zindagi ka bohat hi khaas hissa ho.
+    </p>
+
+    <p>
+      Tumhari khushi mere liye bohat maayne rakhti hai.
+      Tumhari ek muskurahat mera din bana deti hai.
+      Main chahta hoon ke tum hamesha khush raho aur
+      tumhein zindagi ki har woh khushi mile jiski tum haqdar ho.
+    </p>
+
+    <p>
+      Kabhi kabhi mere paas apni feelings bayan karne
+      ke liye alfaaz nahi hote, lekin iska matlab yeh nahi
+      ke mere dil mein tumhare liye pyaar kam hai.
+      Tum mere liye bohat special ho.
+    </p>
+
+    <p>
+      Main tumhari bohat qadar karta hoon.
+      Tumhari presence aur tumse judi choti choti
+      baatein mere liye bohat important hain.
+    </p>
+
+    <h3>
+      Main tumse kal bhi bohat pyaar karta tha,
+      aaj bhi karta hoon aur InshaAllah hamesha karta rahunga. ❤️
+    </h3>
+
+    <p class="signature">
+      Sirf tumhara,<br>
+      Ahmad 💗
+    </p>
+
+    <a class="surprise-link" href="#secret">
+      A Little Secret 🤫
+    </a>
+
+  </div>
+
+</section>
+
+<!-- 7. SECRET MESSAGE -->
+<section class="secret-section" id="secret">
+
+  <div class="card reveal">
+
+    <div class="heart">💌</div>
+
+    <p class="small-title">JUST FOR YOU</p>
+
+    <h2>A Secret From My Heart</h2>
+
+    <p>
+      Maryam, there is something special
+      hidden just for you...
+    </p>
+
+    <button type="button" id="secretBtn">
+      Tap to Reveal ❤️
+    </button>
+
+    <div id="secretText">
+
+      <div class="heart">💖</div>
+
+      <h3>You Are Truly Special!</h3>
+
+      <p>
+        Sometimes words are not enough to explain
+        how important someone is.
+
+        You are one of those special people
+        who make life more beautiful.
+
+        I hope you always smile, always stay happy
+        and never forget how special you are.
+      </p>
+
+      <h3>With love, Ahmad 💗</h3>
+
+    </div>
+
+    <a class="surprise-link" href="#gift">
+      Final Surprise 🎁
+    </a>
+
+  </div>
+
+</section>
+
+<!-- 8. GIFT SURPRISE -->
+<section class="burgundy-section" id="gift">
+
+  <div class="card reveal">
+
+    <p class="small-title">ONE LAST SURPRISE</p>
+
+    <h2>A Little Gift for You 🎁</h2>
+
+    <p>Tap the gift to open your final surprise.</p>
+
+    <div class="gift" id="giftBtn" role="button" tabindex="0" aria-label="Open gift">
+      🎁
+    </div>
+
+    <div id="giftMessage">
+
+      <div class="heart">💝</div>
+
+      <h2>Happy Birthday Maryam!</h2>
+
+      <p>
+        I hope this little website brings a smile
+        to your face and makes your birthday
+        a little more special.
+      </p>
+
+      <h3>Stay happy, always. ❤️</h3>
+
+      <p class="signature">With love, Ahmad 💗</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- 9. FINAL MESSAGE -->
+<section class="dark-section" id="ending">
+
+  <div class="card reveal">
+
+    <div class="heart">💝</div>
+
+    <h2>Happy Birthday Once Again!</h2>
+
+    <p>
+      Maryam, hamesha khush rehna,
+      apni muskurahat kabhi mat khona.
+    </p>
+
+    <h3>With lots of love, Ahmad ❤️</h3>
+
+    <a class="surprise-link" href="#home">
+      Back to Beginning ↑
+    </a>
+
+  </div>
+
+</section>
+
+<footer>
+  Made with love ❤️ by Ahmad
+  <br>
+  Especially for Maryam
+</footer>
+
+<script>
+/* MUSIC */
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+
+musicBtn.addEventListener("click", async function() {
+  try {
+    if (music.paused) {
+      await music.play();
+      musicBtn.textContent = "⏸ Pause Music";
+    } else {
+      music.pause();
+      musicBtn.textContent = "🎵 Play Music";
+    }
+  } catch (error) {
+    alert("Music play nahi ho rahi. music.mp3 file check karo.");
+  }
+});
+
+/* CONTINUOUS LIVE PARTICLES */
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+let width = 0;
+let height = 0;
+
+function resizeCanvas() {
+  const ratio = Math.min(window.devicePixelRatio || 1, 2);
+
+  width = window.innerWidth;
+  height = window.innerHeight;
+
+  canvas.width = width * ratio;
+  canvas.height = height * ratio;
+
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+
+  const count = Math.min(100, Math.floor(width / 10));
+
+  particles = [];
+
+  for (let i = 0; i < count; i++) {
+    particles.push({
+      x: Math.random() * width,
+      y: Math.random() * height,
+      size: Math.random() * 2.5 + .5,
+      speed: Math.random() * .5 + .15,
+      drift: (Math.random() - .5) * .35,
+      alpha: Math.random() * .6 + .2,
+      twinkle: Math.random() * .025 + .005,
+      heart: Math.random() > .91
+    });
+  }
+}
+
+function animateParticles() {
+  ctx.clearRect(0, 0, width, height);
+
+  particles.forEach(p => {
+    p.y -= p.speed;
+    p.x += p.drift;
+
+    p.alpha += p.twinkle;
+
+    if (p.alpha > .85 || p.alpha < .15) {
+      p.twinkle *= -1;
+    }
+
+    if (p.y < -20) {
+      p.y = height + 20;
+      p.x = Math.random() * width;
+    }
+
+    if (p.x < -20) p.x = width + 20;
+    if (p.x > width + 20) p.x = -20;
+
+    ctx.globalAlpha = Math.max(.1, p.alpha);
+    ctx.fillStyle = p.heart ? "#f39ac4" : "#ffffff";
+
+    if (p.heart) {
+      ctx.font = (p.size * 8) + "px Georgia";
+      ctx.fillText("♥", p.x, p.y);
+    } else {
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  });
+
+  ctx.globalAlpha = 1;
+
+  requestAnimationFrame(animateParticles);
+}
+
+window.addEventListener("resize", resizeCanvas);
+
+resizeCanvas();
+animateParticles();
+
+/* SCROLL REVEAL */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+    }
+  });
+}, {
+  threshold: .12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+/* CONFETTI */
+function celebrate() {
+  const container = document.getElementById("confetti-container");
+  const colors = ["#f5b6d4", "#b66be0", "#e8a0bd", "#ffffff"];
+
+  for (let i = 0; i < 70; i++) {
+    const piece = document.createElement("div");
+
+    piece.className = "confetti";
+    piece.style.setProperty("--left", Math.random() * 100 + "%");
+    piece.style.setProperty("--duration", (2 + Math.random() * 3) + "s");
+    piece.style.setProperty("--color",
+      colors[Math.floor(Math.random() * colors.length)]
+    );
+
+    container.appendChild(piece);
+
+    setTimeout(() => piece.remove(), 5500);
+  }
+}
+
+/* SECRET MESSAGE */
+const secretBtn = document.getElementById("secretBtn");
+const secretText = document.getElementById("secretText");
+
+secretBtn.addEventListener("click", function() {
+  if (secretText.classList.contains("show")) return;
+
+  secretText.classList.add("show");
+  secretBtn.textContent = "Your Secret Is Revealed ❤️";
+  secretBtn.disabled = true;
+
+  celebrate();
+});
+
+/* GIFT OPENING */
+const giftBtn = document.getElementById("giftBtn");
+const giftMessage = document.getElementById("giftMessage");
+
+function openGift() {
+  if (giftMessage.classList.contains("show")) return;
+
+  giftBtn.textContent = "🎉";
+  giftBtn.style.animation = "none";
+  giftBtn.style.transform = "scale(1.3)";
+
+  giftMessage.classList.add("show");
+
+  celebrate();
+}
+
+giftBtn.addEventListener("click", openGift);
+
+giftBtn.addEventListener("keydown", function(event) {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    openGift();
+  }
+});
+
+/* FIRST CELEBRATION */
+window.addEventListener("load", () => {
+  celebrate();
+});
+</script>
+
+</body>
+</html>
